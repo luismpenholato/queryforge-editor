@@ -5,14 +5,11 @@
 [![VS Marketplace Installs](https://vsmarketplacebadges.dev/installs/queryforge-tools.queryforge-editor.svg?label=Installs)](https://marketplace.visualstudio.com/items?itemName=queryforge-tools.queryforge-editor)
 [![Open VSX Version](https://img.shields.io/open-vsx/v/queryforge-tools/queryforge-editor?label=Open%20VSX)](https://open-vsx.org/extension/queryforge-tools/queryforge-editor)
 [![Open VSX Downloads](https://img.shields.io/open-vsx/dt/queryforge-tools/queryforge-editor?label=Downloads)](https://open-vsx.org/extension/queryforge-tools/queryforge-editor)
-[![GitHub Sponsors](https://img.shields.io/github/sponsors/luismpenholato?label=Sponsor&logo=githubsponsors&logoColor=white&color=ea4aaa)](https://github.com/sponsors/luismpenholato)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 QueryForge detects risky LINQ and Entity Framework query patterns directly in your editor. Analysis runs locally and provides diagnostics, detailed guidance and safe quick fixes.
 
 Built for VS Code and editors compatible with the VS Code extension ecosystem.
-
-This is free local developer tooling. GitHub Sponsors is optional support for maintenance — QueryForge is not a Sponsors-gated product.
 
 [Install](#install) · [Try it](#try-it-in-30-seconds) · [Example](#example) · [Ecosystem](#queryforge-ecosystem) · [Configuration](#configuration) · [When not to trust a finding](#when-not-to-trust-a-finding) · [Development](#development)
 
@@ -122,7 +119,6 @@ Not every diagnostic includes a Quick Fix. Review-required suggestions stay in h
 | `QueryForge: Open Settings`             | Open QueryForge extension settings        |
 | `QueryForge: Clear Diagnostics`         | Clear QueryForge diagnostics and metadata |
 | `QueryForge: Show Output`               | Open the QueryForge output channel        |
-| `QueryForge: Support the Project`       | Open GitHub Sponsors (optional)           |
 
 ## Current capabilities
 
@@ -294,18 +290,6 @@ Extension ID:
 - [Report a bug](https://github.com/luismpenholato/queryforge-editor/issues/new?template=bug_report.yml)
 - [Request a feature](https://github.com/luismpenholato/queryforge-editor/issues/new?template=feature_request.yml)
 - [Security advisories](https://github.com/luismpenholato/queryforge-editor/security/advisories/new)
-
-## Support the project
-
-QueryForge Editor is free, open source and fully usable without sponsorship.
-
-If the extension helps your daily work, optional support through [GitHub Sponsors](https://github.com/sponsors/luismpenholato) funds continued maintenance:
-
-- analyzer and editor improvements;
-- editor compatibility updates;
-- documentation;
-- issue resolution;
-- ongoing open-source maintenance.
 
 ## License
 
